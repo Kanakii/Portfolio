@@ -1,0 +1,55 @@
+---
+import "@fontsource-variable/dynapuff/wght.css";
+import "@fontsource/comfortaa/400.css";
+import "@fontsource/fredoka-one/400.css";
+import '@fontsource-variable/fredoka/wght.css';
+import '@fontsource/geist-sans/400.css';
+import Header from "../components/Header.astro";
+
+interface Props {
+  title: string;
+  description: string;
+}
+
+const { description, title } = Astro.props;
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content={description} />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{title}</title>
+    <meta name="darkreader-lock" />
+  </head>
+
+  <body>
+    <Header />
+      <slot />
+    <style is:global>
+        :root {
+            --background: #11111b;
+            --text-primary: #cdd6f4;
+            --sub-text-1: #bac2de;
+            --sub-text-2: #a6adc8;
+
+        }
+        html {
+            font-family:  "geist-sans",system-ui, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+       body {
+        background-color: var(--background);
+        color: var(--text-primary);
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+        overscroll-behavior: none;
+      }
+    </style>
+  </body>
+</html>

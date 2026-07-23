@@ -1,0 +1,27 @@
+[
+    {
+        "title": "Administración de Sistemas Informáticos en Red",
+        "company": "IES San Juan de la Cruz",
+        "date": "Septiembre 2022 - Mayo 2024",
+        "description": [
+            "Administrar sistemas operativos de servidor, instalando y configurando el software, en condiciones de calidad para asegurar el funcionamiento del sistema.",
+            "Administrar servicios de red (web, mensajería electrónica y transferencia de archivos, entre otros) instalando y configurando el software, en condiciones de calidad.",
+            "Implantar y gestionar bases de datos instalando y administrando el software de gestión en condiciones de calidad, según las características de la explotación.",
+            "Evaluar el rendimiento de los dispositivos hardware identificando posibilidades de mejoras según las necesidades de funcionamiento."
+
+        ],
+        "skills": [
+            "HTML",
+            "CSS",
+            "PHP",
+            "MySQL",
+            "JavaScript",
+            "Docker",
+            "VirtualBox",
+            "Cisco Packet Tarcer",
+            "Hardware",
+            "Linux"
+
+        ]
+    }
+]

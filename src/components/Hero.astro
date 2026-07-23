@@ -1,0 +1,62 @@
+---
+import GitHubIcon from './icons/GitHub.astro';
+import LinkedInIcon from './icons/LinkedIn.astro';
+import MailIcon from './icons/Mail.astro';
+import SparklesIcon from './icons/Sparkles.astro';
+import Badge from './Badge.astro';
+import { ConstellationBackground } from '../hooks/BackgroundPoints.jsx';
+---
+
+<div class="relative w-full overflow-hidden flex-col min-h-screen">
+
+    
+    <div class=" px-20 max-w-4xl mx-auto py-50 mb-30">
+    
+        <h1 class="relative text-4xl md:text-6xl mb-4 font-['Fredoka_one'] tracking-wide leading-tight">
+            <span>Adrián Vélez</span>
+            <a 
+            href=""
+            class="left-full top-1/2 ml-3 inline-flex items-center -translate-y-2.5 transition md:justify-center md:hover:scale-105"
+            >
+                <Badge>Disponible para trabajar<SparklesIcon class="size-4 text-sparkle ml-1.5" /></Badge>
+            </a>
+
+            <!-- <span class="left-full top-1/2 ml-3 inline-flex items-center animate-pulse text-primary translate-y-1.5"><SparklesIcon class="size-12" /></span> -->
+        </h1>
+        
+        <h2 class="text-2xl font-medium tracking-wide">
+            Desarrollador <span class="text-primary font-['Fredoka_one']">Full Stack</span>
+        </h2>
+        
+        <p class="mt-6 max-w-2xl leading-8 text-balance text-muted-foreground">
+            Siempre aprendiendo para aplicar la tecnología correcta en el momento adecuado. 
+            Desarrollo interfaces atractivas manteniendo un código limpio, eficiente y escalable.
+        </p>
+            <nav class="flex flex-nowrap gap-10 mt-8 ">
+                <a href="mailto:aadrianvelezmart@gmail.com"
+                target="_blank"
+                class="hover:before:shadow-[0_0_40px_20px_#eba0ac] inline-flex items-center justify-center before:absolute before:-z-1 before:transition-all before:duration-900 before:opacity-60">
+                    <MailIcon class="size-10" />
+                </a>
+                <a href="https://www.linkedin.com/in/adrianvelezmartinez/"
+                 target="_blank"
+                class="hover:before:shadow-[0_0_40px_20px_#eba0ac] inline-flex items-center justify-center before:absolute before:-z-1 before:transition-all before:duration-900 before:opacity-60">
+                     <LinkedInIcon class="size-10" />
+                </a>
+                <a href="https://github.com/Kanakii"
+                target="_blank"
+                class="hover:before:shadow-[0_0_40px_20px_#eba0ac] inline-flex items-center justify-center before:absolute before:-z-1 before:transition-all before:duration-900 before:opacity-60">
+                    <GitHubIcon class="size-10" />
+                </a>
+            </nav>
+
+    </div>
+    <div class="absolute top-0 left-0 w-full h-screen pointer-events-none">
+        <ConstellationBackground count={40} />
+
+        <div class="absolute top-0 right-0 w-2/5 h-1/2 bg-linear-to-bl from-primary to-transparent rounded-full blur-2xl opacity-20" />
+
+        <div class="absolute bottom-0 left-0 w-2/5 h-1/2 bg-linear-to-tr from-primary to-transparent rounded-full blur-2xl opacity-10" />
+    </div>
+    
+</div>

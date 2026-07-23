@@ -1,0 +1,64 @@
+---
+import LinkHeader from './LinkHeader.astro'
+---
+
+<header id="navbar" class="top-0 fixed inset-x-0 w-full z-50 py-6 bg-transparent border-b border-transparent transition-all duration-300 ease-in-out">
+  <div class="relative flex justify-center items-center">
+    <nav class="space-x-8 flex">
+
+      <LinkHeader href="/">
+        <span slot="text">Inicio</span>
+      </LinkHeader>
+
+      <LinkHeader href="#experiencia">
+        <span slot="text">Experiencia</span>
+      </LinkHeader>
+
+      <!-- <LinkHeader href="#projects">
+        <span slot="text">Proyectos</span>
+      </LinkHeader> -->
+
+      <LinkHeader href="#skills">
+        <span slot="text">Habilidades</span>
+      </LinkHeader>
+
+      <LinkHeader href="#about">
+        <span slot="text">Sobre mí</span>
+      </LinkHeader>
+
+      <LinkHeader href="#contact">
+        <span slot="text">Contacto</span>
+      </LinkHeader>
+         
+    </nav>
+  </div>
+</header>
+
+<script>
+  // Definimos las listas de clases fuera para que estén listas
+  const transparent = ['bg-transparent', 'border-transparent', 'py-6'];
+  const  colors = ['bg-mantle/40', 'backdrop-blur-md', 'border-primary/40', 'py-6'];
+
+  // Escuchamos el scroll de la ventana de forma global y directa
+  window.addEventListener('scroll', () => {
+    // Buscamos el header justo en el momento del scroll para evitar que falle en Astro
+    const header = document.getElementById('navbar');
+    if (!header) return;
+
+    if (window.scrollY > 10) {
+      // Si baja: Quita transparente (Foto 1) y pone el fondo con blur (Foto 2)
+      header.classList.remove(...transparent);
+      header.classList.add(...colors);
+    } else {
+      // Si sube arriba del todo: Quita el fondo con blur (Foto 2) y vuelve a transparente (Foto 1)
+      header.classList.remove(...colors);
+      header.classList.add(...transparent);
+    }
+  });
+</script>
+
+
+
+
+
+

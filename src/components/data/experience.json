@@ -1,0 +1,23 @@
+[
+    {
+        "title": "Desarrollador Web",
+        "company": "TNW Agency",
+        "date": "Marzo 2024 - Mayo 2024",
+        "description": [
+            "Desarrollador de sitios web a medida utilizando WordPress, adaptando temas y plugins mediante CSS, HTML y PHP.",
+            "Configuración, optimización y mantenimiento de tiendas online complejas con WooCommerce, integrando pasarelas de pago y sistemas de gestión de envíos.",
+            "Optimización de rendimiento y experiencia del usuario en sitios web existentes.",
+            "Maquetación y diseño responsive de páginas web. Además, implementación de protocolos de seguridad (certificados SSL, firewalls, anti-malware)."
+        ],
+        "skills": [
+            "HTML",
+            "CSS",
+            "PHP",
+            "WordPress",
+            "WooCommerce",
+            "Optimización de rendimiento",
+            "Seguridad web"
+        ]
+
+    }
+]

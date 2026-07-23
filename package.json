@@ -1,0 +1,35 @@
+{
+  "name": "",
+  "type": "module",
+  "version": "0.0.1",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/react": "5.0.5",
+    "@fontsource-variable/dynapuff": "5.2.8",
+    "@fontsource-variable/fredoka": "5.2.10",
+    "@fontsource/bowlby-one-sc": "5.2.8",
+    "@fontsource/comfortaa": "5.2.8",
+    "@fontsource/fira-code": "5.2.7",
+    "@fontsource/fredoka-one": "5.2.5",
+    "@fontsource/geist-sans": "5.2.5",
+    "@fontsource/lobster": "5.2.8",
+    "@fontsource/rampart-one": "5.2.8",
+    "@fontsource/righteous": "5.2.7",
+    "@tailwindcss/vite": "4.3.0",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "astro": "6.3.3",
+    "astro-icon": "^1.1.5",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "tailwindcss": "4.3.0"
+  }
+}

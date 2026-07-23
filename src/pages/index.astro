@@ -1,0 +1,26 @@
+---
+import '../styles/global.css'
+import Layout from '../layout/Layout.astro';
+import Hero from '../components/Hero.astro';
+import AboutMe from '../components/AboutMe.astro';
+import WorkExperience from '../components/WorkExperienceItem.astro';
+import Skills from '../components/Skills.astro'
+import Contact from '../components/contact.astro';
+
+---
+<Layout
+  	title="Adrian Portfolio"
+	description="Portfolio de Adrian, un desarrollador web con experiencia en JavaScript, React y Astro. Explora mis proyectos y habilidades en el desarrollo web."
+>
+<main>
+	<Hero />
+	<WorkExperience />
+	<Skills />
+	<AboutMe />
+	<Contact />
+</main>
+
+</Layout>
+
+
+

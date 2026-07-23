@@ -1,0 +1,111 @@
+---
+
+import Html from "./icons/Html.astro"
+import GithubSvg from "./icons/GitHubSvg.astro"
+import AstroIcon from "./icons/Astro.astro"
+import CSS from "./icons/CSS.astro"
+import Git from "./icons/Git.astro"
+import JavaScript from "./icons/JavaScript.astro"
+import Linux from "./icons/Linux.astro"
+import MySQL from "./icons/MySQL.astro"
+import Pnpm from "./icons/pnpm.astro"
+import React from "./icons/React.astro"
+import ReactRouter from "./icons/ReactRouter.astro"
+import TailwindCss from "./icons/TailwindCss.astro"
+import VisualStudio from "./icons/VisualStudio.astro"
+import Vite from "./icons/Vite.astro"
+import WordPress from "./icons/WordPress.astro"
+
+import SvgPill from "./SvgPill.astro"
+---
+
+<section id="skills" class="flex flex-col justify-center items-center px-20 max-w-4xl mx-auto overflow-hidden">
+    <h2 class="md:text-4xl text-xl font-[Fredoka_one] mb-4 tracking-wide leading-tight">
+        Habilidades
+    </h2>
+
+      <hr class="h-px w-36 bg-linear-to-r from-transparent via-primary to-transparent mx-auto mb-10 border-0" />
+
+      <div class="w-full max-w-5xl">
+         <!--FrontEnd y Backend -->
+        <div class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-4 lg:grid-cols-4 xl:grid-cols-5 gap-4 mb-6">
+
+            <SvgPill>
+                <Html/>
+                <span slot="subtext">HTML</span>
+            </SvgPill>
+
+            <SvgPill>
+                <CSS class="size-12"/>
+                <span slot="subtext">CSS</span>
+            </SvgPill>
+
+            <SvgPill>
+                <JavaScript class="size-12"/>
+                <span slot="subtext">JavaScript</span>
+            </SvgPill>
+
+            <SvgPill>
+                <TailwindCss class="size-12"/>
+                <span slot="subtext">Tailwind CSS</span>
+            </SvgPill>
+
+            <SvgPill>
+                <React class="size-12"/>
+                <span slot="subtext">React</span>
+            </SvgPill>
+
+            <SvgPill>
+                <ReactRouter class="size-12"/>
+                <span slot="subtext">React Router</span>
+            </SvgPill>
+
+            <SvgPill>
+                <AstroIcon class="size-12"/>
+                <span slot="subtext">Astro</span>
+            </SvgPill>
+
+            <SvgPill>
+                <Vite class="size-12"/>
+                <span slot="subtext">Vite</span>
+            </SvgPill>
+            
+            <SvgPill>
+                <GithubSvg class="size-12"/>
+                <span slot="subtext">GitHub</span>
+            </SvgPill>
+
+            <SvgPill>
+                <Git class="size-12"/>
+                <span slot="subtext">Git</span>
+            </SvgPill>
+
+            <SvgPill>
+                <Linux class="size-12"/>
+                <span slot="subtext">Linux</span>
+            </SvgPill>
+
+            <SvgPill>
+                <MySQL class="size-12"/>
+                <span slot="subtext">MySQL</span>
+            </SvgPill>
+
+            <SvgPill>
+                <Pnpm class="size-12"/>
+                <span slot="subtext">pnpm</span>
+            </SvgPill>
+
+            <SvgPill>
+                <VisualStudio class="size-12"/>
+                <span slot="subtext">Visual Studio</span>
+            </SvgPill>
+
+            <SvgPill>
+                <WordPress class="size-12"/>
+                <span slot="subtext">WordPress</span>
+            </SvgPill>
+
+        </div>
+
+      </div>
+</section>

@@ -1,0 +1,11 @@
+allowBuilds:
+  esbuild: true
+  sharp: true
+  semver: true
+minimumReleaseAge: 1440
+minimumReleaseAgeExclude:
+  - astro@6.3.3
+  - react
+  - "@vitejs/*"
+  - "@babel/core"
+  - "@astrojs/*"

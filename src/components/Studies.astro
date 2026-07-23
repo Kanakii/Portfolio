@@ -1,0 +1,16 @@
+---
+
+import ExperienceItem from './ExperienceItem.astro';
+import studies from './data/studies.json'
+
+---
+
+<ol class="relative" aria-label="Experiencia laboral">
+  {
+    studies.map((exp, i) => (
+      <li class="anim-fade-in" style={`animation-delay: ${i * 150}ms`}>
+        <ExperienceItem {...exp} />
+      </li>
+    ))
+  }
+</ol>

@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #eba0ac;
+    --color-primary-30: rgba(235, 160, 172, 0.3);
+    --color-background: #11111b;
+    --color-text: #cdd6f4;
+    --color-text-30: rgba(205, 214, 244, 0.3);
+    --color-sparkle: #f9e2af;
+    --color-base: #1e1e2e;
+    --color-mantle: #181825;
+    --color-subtext1: #bac2de;
+    --color-subtext0: #a6adc8;
+    --color-overlay2: #9399b2;
+    --color-overlay1: #7f849c;
+    --color-overlay0: #6c7086;
+    --color-surface2: #585b70;
+    --color-surface1: #45475a;
+    --color-surface0: #313244;
+}
+
+/* Smooth in-page scrolling for anchor links */
+html {
+    scroll-behavior: smooth;
+}

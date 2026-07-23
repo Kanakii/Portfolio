@@ -1,0 +1,36 @@
+---
+import WorkExperienceIcon from '../components/icons/WorkExperienceIcon.astro'
+import SchoolIcon from '../components/icons/School.astro'
+import DivExperienciaEstudios from '../components/DivExperienciaEstudios.astro'
+import Experience from './Experience.astro'
+import Studies from './Studies.astro'
+
+---
+
+<section id="experiencia" class="justify-center items-center flex flex-col px-20 max-w-4xl mx-auto">
+    <h2 class="md:text-4xl text-xl font-[Fredoka_one] mb-4 tracking-wide leading-tight">
+        Experiencia y Educación
+    </h2>
+
+    <hr class="h-px w-56 bg-linear-to-r from-transparent via-primary to-transparent mx-auto mb-10 border-0" />
+
+    <!-- Encabezado Experiencia Laboral -->
+    <DivExperienciaEstudios>
+        <WorkExperienceIcon class="size-6" slot="icon" />
+        <span slot="title">Experiencia Laboral</span>
+        <span slot="subtitle">1 Experiencia</span>
+    </DivExperienciaEstudios>
+
+    <Experience />
+
+        <!-- Encabezado Estudios Académicos -->
+    <DivExperienciaEstudios>
+        <SchoolIcon class="size-6" slot="icon" />
+        <span slot="title">Estudios Académicos</span>
+        <span slot="subtitle">1 Grado</span>
+    </DivExperienciaEstudios>
+
+    <Studies />
+
+
+</section>
